@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@remotion/captions": "4.0.538",
-    "@remotion/cli": "4.0.538",
+    "@remotion/cli": "4.0.551",
     "@remotion/zod-types": "4.0.538",
     "react": "19.3.1",
     "react-dom": "19.3.1",
